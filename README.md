@@ -1,2 +1,2 @@
-# java-practice
+# Cpp-practice
 java and DSA practice
